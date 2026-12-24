@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-23T04:45:51.054229+00:00",
-  "total_jobs": 260335,
-  "total_chunks": 53,
+  "last_updated": "2026-12-24T04:58:18.337996+00:00",
+  "total_jobs": 267934,
+  "total_chunks": 54,
   "chunks": [
     "jobs_chunk_0.json.gz",
     "jobs_chunk_1.json.gz",
@@ -55,6 +55,7 @@
     "jobs_chunk_49.json.gz",
     "jobs_chunk_50.json.gz",
     "jobs_chunk_51.json.gz",
-    "jobs_chunk_52.json.gz"
+    "jobs_chunk_52.json.gz",
+    "jobs_chunk_53.json.gz"
   ]
 }
